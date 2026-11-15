@@ -1,0 +1,10 @@
+{
+  "owner_exception": true,
+  "date": "2026-11-15",
+  "book": "boost",
+  "reason": "Boost recon gap is the DN sleeve mark, published exactly on pyd.fi/transparency: DN book $47.899604, live mark $48.751652, mark +$0.852048. Cash and principal reconciliation are clean (Core -$0.011, inside the 5 bps band); no missing cash. This exception covers the 2026-11-15 attestation day only and is re-reviewed daily.",
+  "dn_book_usd": 47.899604,
+  "dn_live_usd": 48.751652,
+  "dn_mark_usd": 0.852048,
+  "published_at": "2026-11-15T18:15:00Z"
+}
